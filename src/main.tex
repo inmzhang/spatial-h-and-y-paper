@@ -1,0 +1,49 @@
+\documentclass[a4paper,onecolumn,unpublished]{quantumarticle}
+\pdfoutput=1
+\usepackage[T1]{fontenc}
+\DeclareFontSeriesDefault[rm]{bf}{b}
+% quantumarticle supplies its own caption font. Use caption's standard layout.
+\makeatletter\let\@makecaption\@undefined\makeatother
+\usepackage{amsmath,amssymb,mathtools,graphicx,xcolor,ragged2e}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\definecolor{plum}{HTML}{69238A}
+\hypersetup{colorlinks=true,linkcolor=plum,citecolor=plum,urlcolor=plum}
+\graphicspath{{../figures/}{figures/}}
+\emergencystretch=1.5em
+\input{macros}
+
+\title{Efficient spatial access to the surface code Hadamard and \texorpdfstring{$Y$}{Y} basis}
+\author{Yiming Zhang}
+\email{zhangyiming21@mail.ustc.edu.cn}
+\affiliation{Hefei National Research Center for Physical Sciences at the Microscale and School of Physical Sciences, University of Science and Technology of China}
+\affiliation{Shanghai Research Center for Quantum Science and CAS Center for Excellence in Quantum Information and Quantum Physics, University of Science and Technology of China}
+
+\begin{document}
+\maketitle
+% Let hyperref expand the math alternative in the PDF title.
+\makeatletter\hypersetup{pdftitle={\@title},pdfauthor={Yiming Zhang}}\makeatother
+\captionsetup{hypcap=false}
+% Use CM-Super for prose and retain Quantum's Latin Modern headings and math.
+\fontfamily{cmr}\selectfont
+\begin{abstract}
+In topological spacetime diagrams, surface-code Clifford computations can be rotated freely between space and time to trade circuit depth for qubit footprint. At the physical circuit level, however, this symmetry has been obstructed by the lack of efficient circuit constructions for spatial Hadamard pipes and spatial $Y$-basis blocks. At code distance $d$, we construct circuits that implement the spatial Hadamard pipe in place without additional overhead and realize the spatial $Y$-basis block in a $d \times d \times d$ spacetime volume. We use Monte Carlo sampling to benchmark the performance of both constructions under circuit-level noise. Together, these primitives make full Clifford spacetime symmetry practical in physical surface-code circuits at low overhead, giving lattice-surgery compilers more freedom to orient operations across space and time.
+\end{abstract}
+\clubpenalty=10000
+\widowpenalty=10000
+\brokenpenalty=10000
+
+\begin{quote}
+\textbf{Data availability}\enspace\emph{The \href{https://github.com/inmzhang/bloq}{Bloq} compiler~\cite{bloqrepo} implements these circuits. The \href{https://github.com/inmzhang/surface-code-spatial-y-paper}{paper repository} contains the scripts, data and circuits needed to reproduce the results.}
+\end{quote}
+
+\input{sections/01_introduction}
+\input{sections/02_spatial_hadamard}
+\input{sections/03_spatial_y}
+\input{sections/04_numerics}
+\input{sections/05_outlook}
+
+\normalfont\RaggedRight
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

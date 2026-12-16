@@ -1,0 +1,16 @@
+[package]
+name = "bloq-export"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.98"
+publish = false
+
+[[bin]]
+name = "bloq-export"
+path = "export.rs"
+
+[dependencies]
+bloq_compile = { git = "https://github.com/inmzhang/bloq", rev = "8f98f30c8ffc2ce23d2ee4a053f1966544306395" }
+bloq_graph = { git = "https://github.com/inmzhang/bloq", rev = "8f98f30c8ffc2ce23d2ee4a053f1966544306395" }
+bloq_stim = { git = "https://github.com/inmzhang/bloq", rev = "8f98f30c8ffc2ce23d2ee4a053f1966544306395", features = ["verify"] }
+stim = "0.4.5"

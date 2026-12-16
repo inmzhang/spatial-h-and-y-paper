@@ -1,0 +1,8 @@
+[doc]
+name = "surface-code-spatial-y-paper"
+bundle = "https://data1.fullyjustified.net/tlextras-2022.0r0.tar"
+
+[[output]]
+name = "main"
+type = "pdf"
+inputs = "main.tex"

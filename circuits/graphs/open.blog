@@ -1,0 +1,13 @@
+BLOG 1.0
+module main {
+  in q_in: data = 0
+  out q_out: data = 2
+  0: Port [0,0,0] <In>
+  1: XZX [0,0,1]
+  2: Port [0,0,2] <Out>
+  3: Y [1,0,1]
+  0 -> +Z
+  1 -> +Z
+  1 -> +X
+  feedback Z 2
+}

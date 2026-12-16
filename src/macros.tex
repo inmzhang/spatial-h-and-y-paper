@@ -1,0 +1,16 @@
+\DeclarePairedDelimiter{\ket}{\lvert}{\rangle}
+
+% Keep each large diagram with the argument that reads it.
+\newcommand{\spread}[1]{\par\medskip\noindent\begin{minipage}{\linewidth}
+#1
+\end{minipage}\par\medskip}
+\newcommand{\diagram}[4][1]{%
+  {\centering\includegraphics[width=#1\linewidth]{#2.pdf}\par}
+  \captionof{figure}{\ignorespaces#4}\label{fig:#3}}
+\newcommand{\slicepage}[4]{%
+  \begin{figure}[p]
+    \centering
+    \makebox[\linewidth]{\includegraphics[#1]{#2.pdf}}\par
+    \caption{\ignorespaces#4}\label{fig:#3}
+  \end{figure}}
+\newcommand{\code}[1]{\texttt{#1}}

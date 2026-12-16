@@ -1,0 +1,91 @@
+{
+  "stabilizers": [
+    "X..XXYX",
+    "Z.ZXYXY",
+    "X.X..YX",
+    ".ZZ.ZZ.",
+    "XXX.XY.",
+    ".Z...ZZ",
+    "...ZZZZ"
+  ],
+  "max_i": 3,
+  "max_j": 3,
+  "ports": [
+    {
+      "location": [
+        3,
+        0,
+        1
+      ],
+      "direction": "-I",
+      "z_basis_direction": "J"
+    },
+    {
+      "location": [
+        0,
+        3,
+        0
+      ],
+      "direction": "-J",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        3,
+        1,
+        0
+      ],
+      "direction": "-I",
+      "z_basis_direction": "J"
+    },
+    {
+      "location": [
+        3,
+        2,
+        1
+      ],
+      "direction": "-I",
+      "z_basis_direction": "K"
+    },
+    {
+      "location": [
+        0,
+        2,
+        3
+      ],
+      "direction": "-K",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        2,
+        1,
+        3
+      ],
+      "direction": "-K",
+      "z_basis_direction": "J"
+    },
+    {
+      "location": [
+        0,
+        0,
+        3
+      ],
+      "direction": "-K",
+      "z_basis_direction": "I"
+    }
+  ],
+  "port_order": [
+    "CCZ left",
+    "CCZ middle",
+    "CCZ right",
+    "T catalyst in",
+    "T catalyst out",
+    "T out 1",
+    "T out 2"
+  ],
+  "output_frame": {
+    "raw": "IXX",
+    "spatial_hy": "IXX"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "max_i": 5,
+  "max_j": 3,
+  "ports": [
+    {
+      "location": [
+        2,
+        1,
+        0
+      ],
+      "direction": "+K",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        0,
+        1,
+        0
+      ],
+      "direction": "+K",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        4,
+        1,
+        0
+      ],
+      "direction": "+K",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        2,
+        1,
+        4
+      ],
+      "direction": "-K",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        0,
+        1,
+        4
+      ],
+      "direction": "-K",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        4,
+        1,
+        4
+      ],
+      "direction": "-K",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        0,
+        3,
+        1
+      ],
+      "direction": "-J",
+      "z_basis_direction": "K"
+    },
+    {
+      "location": [
+        4,
+        3,
+        1
+      ],
+      "direction": "-J",
+      "z_basis_direction": "K"
+    },
+    {
+      "location": [
+        1,
+        1,
+        0
+      ],
+      "direction": "+K",
+      "z_basis_direction": "I"
+    },
+    {
+      "location": [
+        3,
+        1,
+        0
+      ],
+      "direction": "+K",
+      "z_basis_direction": "I"
+    }
+  ],
+  "stabilizers": [
+    "YIIXIIIIYY",
+    "IXIIXIXIYI",
+    "IIXIIXIXIY",
+    "ZIIZIIIIII",
+    "IZIIZIIIII",
+    "IIZIIZIIII",
+    "IZIIIIZIII",
+    "IIZIIIIZII",
+    "ZZIIIIIIZI",
+    "ZIZIIIIIIZ"
+  ],
+  "port_order": [
+    "a_in",
+    "b_in",
+    "c_in",
+    "a_out",
+    "b_out",
+    "c_out",
+    "T(b)",
+    "T(c)",
+    "T(a xor b)",
+    "T(a xor c)"
+  ],
+  "output_frame": {
+    "raw": "IIZ",
+    "spatial_hy": "ZII"
+  },
+  "forbidden_cubes": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      2,
+      0
+    ]
+  ]
+}

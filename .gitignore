@@ -1,0 +1,9 @@
+/build/
+/circuits/target/
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+scripts/threejs/node_modules/
+.DS_Store

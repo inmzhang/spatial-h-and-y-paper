@@ -1,0 +1,10 @@
+{
+  "name": "spatial-h-y-paper-threejs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Block graphs and circuit diagrams for the spatial Hadamard and Y-basis paper",
+  "dependencies": {
+    "three": "^0.170.0",
+    "playwright": "^1.49.0"
+  }
+}

@@ -1,0 +1,15 @@
+BLOG 1.0
+
+module main {
+  in east: data = 0
+  in north: data = 4
+  0: Port [1,0,0]
+  1: ZXZ [1,0,1]
+  2: XXZ [0,0,1]
+  3: XZZ [0,1,1]
+  4: Port [0,1,0]
+  0 -> +Z
+  2 -> 1
+  2 -> 3
+  4 -> +Z
+}
