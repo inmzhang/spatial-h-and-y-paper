@@ -77,3 +77,19 @@ cases omit the `_wN` suffix. At distances 3, 5 and 7 the width sweep tests
 Only the memory has width-dependent Monte Carlo counts. In the closed S tests,
 the exact distance drops below the graphlike distance for X → Y starting at
 `d = 7`. The Z → Z tests retain full distance.
+
+## Citation
+
+If you use these results, please cite the [paper](https://arxiv.org/abs/2612.26673):
+
+```bibtex
+@misc{zhang2026spatial,
+  title = {Efficient spatial access to the surface code {Hadamard} and {Y} basis},
+  author = {Zhang, Yiming},
+  year = {2026},
+  eprint = {2612.26673},
+  archivePrefix = {arXiv},
+  primaryClass = {quant-ph},
+  url = {https://arxiv.org/abs/2612.26673}
+}
+```
